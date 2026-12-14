@@ -1,0 +1,7 @@
+*.duckdb
+venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+*.keras
+.env

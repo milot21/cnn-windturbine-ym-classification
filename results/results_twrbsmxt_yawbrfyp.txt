@@ -1,0 +1,36 @@
+TwrBsMxt + YawBrFyp: 2 channels
+30 seeds, batch size 32, 10 epochs
+
+accuracy:   99.54 +/-  0.44      min  97.99      max  99.97      95% CI  99.38 to  99.71
+precision:  99.55 +/-  0.41      min  98.18      max  99.97      95% CI  99.40 to  99.71
+recall:     99.54 +/-  0.45      min  97.95      max  99.97      95% CI  99.37 to  99.71
+
+hypothesis: accuracy is above chance (20%) for 
+t = 985.69, df = 29, p < 0.001, reject the null
+
+hypothesis: accuracy is above 90%
+t = 118.23, df = 29, p < 0.001, reject the null
+
+per yaw angle:
+angle  precision  recall
+  -10      99.98   99.73
+   -5      99.73   99.94
+    0      99.65   99.99
+    5      98.74   99.31
+   10      99.62   98.73
+
+average confusion matrix per seed (rows = actual, columns = predicted):
+       -10     -5      0      5     10
+-10  716.9    1.9    0.0    0.0    0.0
+-5     0.2  718.4    0.2    0.0    0.0
+0      0.0    0.0  716.9    0.1    0.0
+5      0.0    0.0    2.2  714.5    2.7
+10     0.0    0.0    0.1    9.1  707.8
+
+confusion matrix, row percent:
+       -10     -5      0      5     10
+-10  99.73   0.27   0.00   0.00   0.00
+-5    0.02  99.94   0.03   0.00   0.00
+0     0.00   0.00  99.99   0.01   0.00
+5     0.00   0.00   0.31  99.31   0.38
+10    0.00   0.00   0.01   1.26  98.73

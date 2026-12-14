@@ -1,0 +1,36 @@
+SCADA only: 10 channels
+30 seeds, batch size 32, 10 epochs
+
+accuracy:   31.71 +/-  1.36      min  29.80      max  35.81      95% CI  31.20 to  32.22
+precision:  30.21 +/-  1.88      min  26.17      max  34.62      95% CI  29.51 to  30.91
+recall:     31.72 +/-  1.39      min  29.68      max  36.01      95% CI  31.20 to  32.24
+
+hypothesis: accuracy is above chance (20%) for 
+t = 47.01, df = 29, p < 0.001, reject the null
+
+hypothesis: accuracy is above 90%
+t = -233.96, df = 29, p = 1.000, fail to reject the null
+
+per yaw angle:
+angle  precision  recall
+  -10      34.77   59.15
+   -5      24.16   16.00
+    0      24.16   14.17
+    5      26.03   19.04
+   10      38.08   50.21
+
+average confusion matrix per seed (rows = actual, columns = predicted):
+       -10     -5      0      5     10
+-10  425.2  109.4   69.2   48.7   66.2
+-5   331.0  115.0   96.6   83.0   93.2
+0    212.4  114.1  101.6  125.5  163.4
+5    148.6   80.5   90.9  137.0  262.5
+10   105.8   57.0   62.1  132.1  360.0
+
+confusion matrix, row percent:
+       -10     -5      0      5     10
+-10  59.15  15.22   9.63   6.78   9.21
+-5   46.04  16.00  13.44  11.54  12.97
+0    29.63  15.92  14.17  17.51  22.79
+5    20.65  11.18  12.64  19.04  36.49
+10   14.75   7.96   8.66  18.42  50.21

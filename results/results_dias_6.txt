@@ -1,0 +1,36 @@
+Dias subset: 6 channels
+30 seeds, batch size 32, 10 epochs
+
+accuracy:   99.41 +/-  0.47      min  98.05      max 100.00      95% CI  99.23 to  99.59
+precision:  99.42 +/-  0.46      min  98.07      max 100.00      95% CI  99.25 to  99.60
+recall:     99.41 +/-  0.47      min  98.05      max 100.00      95% CI  99.23 to  99.59
+
+hypothesis: accuracy is above chance (20%) for 
+t = 915.81, df = 29, p < 0.001, reject the null
+
+hypothesis: accuracy is above 90%
+t = 108.54, df = 29, p < 0.001, reject the null
+
+per yaw angle:
+angle  precision  recall
+  -10      99.43   99.86
+   -5      99.58   99.42
+    0      99.11   99.72
+    5      99.01   99.05
+   10      99.93   99.01
+
+average confusion matrix per seed (rows = actual, columns = predicted):
+       -10     -5      0      5     10
+-10  717.8    1.0    0.0    0.0    0.0
+-5     4.1  714.7    0.1    0.0    0.0
+0      0.0    2.0  714.9    0.0    0.0
+5      0.0    0.0    6.3  712.6    0.5
+10     0.0    0.0    0.0    7.1  709.8
+
+confusion matrix, row percent:
+       -10     -5      0      5     10
+-10  99.86   0.14   0.00   0.00   0.00
+-5    0.57  99.42   0.01   0.00   0.00
+0     0.00   0.28  99.72   0.00   0.00
+5     0.00   0.00   0.88  99.05   0.07
+10    0.00   0.00   0.00   0.99  99.01
